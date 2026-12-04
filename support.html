@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpreadRemote サポート / Support</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="site"><img src="icon.png" alt=""><a href="./">SpreadRemote</a></header>
+<nav class="lang"><a href="#ja">日本語</a><a href="#en">English</a></nav>
+<section lang="ja" id="ja">
+<h1>サポート</h1>
+<p class="meta">SpreadRemote は、自分の Mac や Windows の画面を iPhone に映して操作するアプリです。</p>
+
+<div class="card">
+<p><strong>お問い合わせ・不具合の報告:</strong>
+<a href="https://github.com/segmen-pixel/spreadremote/issues">GitHub の Issues</a> に書いてください（日本語でも英語でもかまいません）。
+iPhone の機種、相手（Mac か Windows、VNC サーバーの名前）、起きたことを書いてもらえると助かります。パスワードやアドレスは書かないでください。</p>
+</div>
+
+<h2>つなぐ前の準備</h2>
+<p><strong>Mac</strong></p>
+<ol>
+<li>Mac の「システム設定 &gt; 一般 &gt; 共有」で「画面共有」をオンにします。</li>
+<li>SpreadRemote で接続先を追加し、Mac のアドレス（名前か IP アドレス）と、Mac のユーザー名を入れます。ポートは 5900 のままです。</li>
+<li>つなぐと、Mac のパスワードを聞かれます。</li>
+</ol>
+<p><strong>Windows</strong></p>
+<ol>
+<li>Windows に VNC サーバーを入れ、VNC のパスワードを決めます（動作を確かめたのは TightVNC です）。</li>
+<li>SpreadRemote で接続先を追加し、種類を Windows にして、アドレスを入れます。</li>
+<li>つなぐと、VNC のパスワードを聞かれます（Windows のサインインのパスワードではありません）。</li>
+</ol>
+
+<h2>うまくいかないとき</h2>
+<table>
+<tr><th>出る文</th><th>確かめること</th></tr>
+<tr><td>相手が接続を受け付けていません</td><td>Mac の画面共有がオンか。Windows の VNC サーバーが動いているか。ポートが合っているか</td></tr>
+<tr><td>応答がありませんでした</td><td>アドレスが合っているか。相手がスリープしていないか。VPN を使うなら、iPhone と相手の両方でつながっているか</td></tr>
+<tr><td>その名前のコンピュータが見つかりません</td><td>アドレスの打ち間違いが無いか。IP アドレスで試す</td></tr>
+<tr><td>ローカルネットワークの利用が許可されていません</td><td>iPhone の「設定 &gt; プライバシーとセキュリティ &gt; ローカルネットワーク」で SpreadRemote をオンにする</td></tr>
+<tr><td>ログインできませんでした</td><td>ユーザー名とパスワード。何度も失敗すると、相手がしばらく受け付けを止めることがあります</td></tr>
+<tr><td>接続が切れました</td><td>「やり直す」を押す。回線や相手の状態を確かめる</td></tr>
+</table>
+
+<h2>よくある質問</h2>
+<p><strong>キーボードとトラックパッドが出ません。</strong><br>
+半開きの表示は iPhone Duo だけで出ます。平らに開いた縦持ちでは、右下のボタンで出せます。ほかの iPhone や横持ちでは、esc・tab・修飾キー・矢印のキーが出ます。</p>
+<p><strong>キーの並びを変えたい。</strong><br>
+設定のボタンを押して、「キーの並び」で JIS（日本語配列）か US を選びます。</p>
+<p><strong>⌘ や ctrl を押しながら、ほかのキーを押したい。</strong><br>
+修飾キーをタップすると、次の 1 回だけ効きます。もう一度タップすると効きっぱなしになり、さらにタップで戻ります（Windows の win と alt は、2 回タップで単独の 1 回押しになります）。</p>
+<p><strong>日本語を入力したい。</strong><br>
+キーボードのボタンで、iPhone のキーボードが出ます。文を作ってから return で送ります。絵文字など、相手が受け取れない文字は送れません。</p>
+<p><strong>外で使っても安全ですか。</strong><br>
+画面の中身とキー入力は暗号化されません。信頼できるネットワークの中か、VPN（Tailscale など）を通して使ってください。</p>
+<p><strong>音は聞こえますか。ファイルは送れますか。</strong><br>
+どちらもできません。</p>
+</section>
+
+<section lang="en" id="en">
+<h1>Support</h1>
+<p class="meta">SpreadRemote shows the screen of your own Mac or Windows PC on your iPhone and lets you control it.</p>
+
+<div class="card">
+<p><strong>Questions and bug reports:</strong>
+please write to <a href="https://github.com/segmen-pixel/spreadremote/issues">GitHub Issues</a> (English or Japanese).
+It helps if you include your iPhone model, the computer you connect to (Mac or Windows, and the name of the VNC server) and what happened. Please do not include passwords or addresses.</p>
+</div>
+
+<h2>Before you connect</h2>
+<p><strong>Mac</strong></p>
+<ol>
+<li>On the Mac, turn on Screen Sharing in System Settings &gt; General &gt; Sharing.</li>
+<li>In SpreadRemote, add a computer and enter the Mac's address (its name or IP address) and the Mac user name. Leave the port at 5900.</li>
+<li>When you connect, you are asked for the Mac user's password.</li>
+</ol>
+<p><strong>Windows</strong></p>
+<ol>
+<li>Install a VNC server on the Windows PC and set a VNC password (the app was tested with TightVNC).</li>
+<li>In SpreadRemote, add a computer, choose Windows, and enter its address.</li>
+<li>When you connect, you are asked for the VNC password (not your Windows sign-in password).</li>
+</ol>
+
+<h2>If something goes wrong</h2>
+<table>
+<tr><th>Message</th><th>What to check</th></tr>
+<tr><td>The computer isn’t accepting connections</td><td>Is Screen Sharing on on the Mac? Is the VNC server running on the Windows PC? Is the port correct?</td></tr>
+<tr><td>There was no response</td><td>Is the address correct? Is the computer asleep? If you use a VPN, is it connected on both the iPhone and the computer?</td></tr>
+<tr><td>No computer with that name was found</td><td>Check the address for typos, or try the IP address</td></tr>
+<tr><td>SpreadRemote isn’t allowed to use the local network</td><td>Turn on SpreadRemote in Settings &gt; Privacy &amp; Security &gt; Local Network on the iPhone</td></tr>
+<tr><td>Couldn’t log in</td><td>Check the user name and password. After repeated failures, the computer may stop accepting logins for a while</td></tr>
+<tr><td>The connection was lost</td><td>Tap Try Again. Check your connection and the computer</td></tr>
+</table>
+
+<h2>Frequently asked questions</h2>
+<p><strong>The keyboard and trackpad don't appear.</strong><br>
+The half-open layout appears only on iPhone Duo. With the phone flat in portrait, use the button at the bottom right to show them. On other iPhones, and in landscape, a small set of keys (esc, tab, modifiers and arrows) is shown instead.</p>
+<p><strong>I want a different key layout.</strong><br>
+Tap the settings button and choose JIS (Japanese) or US under Key Layout.</p>
+<p><strong>I want to hold ⌘ or ctrl while pressing another key.</strong><br>
+Tap a modifier key and it applies to the next key only. Tap it again to lock it, and once more to release it. (On Windows, tapping win or alt twice sends a single press of that key.)</p>
+<p><strong>I want to type Japanese or other text.</strong><br>
+Tap the keyboard button to bring up the iPhone keyboard. Compose your text, then press return to send it. Characters the computer can't receive, such as emoji, are left out.</p>
+<p><strong>Is it safe to use away from home?</strong><br>
+Screen contents and keystrokes are not encrypted. Use the app on a network you trust, or through a VPN such as Tailscale.</p>
+<p><strong>Can I hear sound or transfer files?</strong><br>
+No, neither is supported.</p>
+</section>
+
+<footer><a href="./">SpreadRemote</a><a href="support.html">サポート / Support</a><a href="privacy.html">プライバシーポリシー / Privacy Policy</a></footer>
+</main>
+</body>
+</html>
